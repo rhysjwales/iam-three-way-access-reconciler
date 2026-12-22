@@ -4,7 +4,7 @@ A 100% client-side, zero-upload browser demo that reconciles access across an ap
 
 This is a practical demo of identity and access management practice, built around a fictional cutover at **Taff Valley Services** (the "Taff Valley Treasury" application). All sample data is synthetic and uses `@taffvalley.example` addresses.
 
-Planned live demo: `rhysj.wales/tools/access-reconciler/`
+Live demo: [https://rhysj.wales/tools/access-reconciler/](https://rhysj.wales/tools/access-reconciler/)
 
 ## Privacy & Security Guarantees
 
